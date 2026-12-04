@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="실무 도구">
 <style>
 /* =====================================================================
-   감정관실 실무 도구 — 인트로 화면 스타일 (v4.2, 「다섯 벌」 백 벌)
+   감정관실 실무 도구 — 인트로 화면 스타일 (v4.1, 「다섯 벌」 백 벌)
    색·글자·면 처리는 다섯 벌 디자인 시스템(tokens.json)을 따른다.
    네 도구(감정앱 r21 · 검색기 v4.2 · 다국어 안내 v5.0 · 적발 절차 v4.2)와 같은 문법이다.
 
@@ -134,25 +134,6 @@ body {
 .tool .go { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 500; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .tool:hover h2 a, .tool.is-on h2 a { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 
-/* ── 스킬 — 열어 쓰는 도구가 아니라 내려받아 내 계정에 설치하는 것. 색 인장을 달지 않고 먹 선 하나로 도구 판과 나눈다.
-   넓은 화면에서는 위 판과 같은 네 단에 놓고, 넷째 단은 매뉴얼이다. ── */
-.skills { margin-top: 44px; border-top: 2px solid var(--ink); padding-top: 22px; }
-.skills h2 { font-family: var(--serif); font-weight: 300; color: var(--ink); font-size: 34px; line-height: 1.2; letter-spacing: -.02em; }
-.sk-lede { margin-top: 8px; max-width: 40em; }
-.skills .ver { margin-top: 4px; font-size: 12.5px; color: var(--mute); }
-.sk-grid { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 36px; margin-top: 20px; }
-.sk { display: flex; flex-direction: column; padding: 18px 0 20px; border-top: 1px solid var(--seam); }
-.sk h3 { font-family: var(--serif); font-weight: 500; font-size: 19.5px; line-height: 1.35; color: var(--ink); }
-.sk p { margin: 6px 0 8px; max-width: 34em; }
-.sk p b { font-weight: 500; color: var(--ink); }
-.sk .basis { margin: auto 0 0; padding-top: 4px; font-size: 12.5px; line-height: 1.6; color: var(--mute); }
-.sk .get { display: block; margin-top: 10px; font-size: 14px; font-weight: 500; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-.sk .get small { font-size: 12.5px; font-weight: 400; color: var(--mute); }
-.sk-warn { margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--seam); font-size: 13px; line-height: 1.7; max-width: 52em; }
-.sk-warn b { font-weight: 500; color: var(--ink); }
-.skip { margin-top: 12px; font-size: 14px; }
-.skip a { font-weight: 500; color: var(--ink); text-underline-offset: 3px; }
-
 /* ── 소개 ── */
 .note { margin-top: 12px; border-top: 1px solid var(--seam); padding-top: 22px; max-width: 43em; }
 .note p { line-height: 1.75; }
@@ -181,9 +162,6 @@ body {
   .tool-ch { display: none; }
   .tool .basis { margin-top: auto; }
   .tool-body { display: flex; flex-direction: column; flex: 1; }
-  .skills { margin-top: 52px; padding-top: 28px; }
-  .sk-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 24px; }
-  .sk { border-top: none; padding: 18px 0 0; }
   .note { margin-top: 44px; padding-top: 26px; }
 }
 
@@ -204,7 +182,6 @@ body {
     <p class="org">국가유산청 문화유산감정관실</p>
     <h1 data-thin>감정관실 실무 도구</h1>
     <p class="lede">감정 현장의 네 가지 도구</p>
-    <p class="skip"><a href="#skills">내 계정에 설치하는 사진 감정 스킬 받기</a></p>
   </header>
 
   <!-- 탁본: 스크립트가 화면 폭에 맞춰 가로·세로로 다시 그린다. 스크립트가 없으면 아래 가로 한 줄이 그대로 보인다 -->
@@ -289,41 +266,6 @@ body {
       </div>
     </div>
 
-    <section class="skills" id="skills" aria-labelledby="sk-h">
-      <h2 id="sk-h" data-thin>사진 감정 스킬</h2>
-      <p class="sk-lede">클로드·제미나이·지피티의 내 계정에 올려 두고 쓰는 스킬입니다. 유물 사진을 올리면 감정 종류에 맞춰 화상 소견을 내고, 명문·인장·굽 같은 부위를 잘라 확대한 근거를 붙입니다.</p>
-      <p class="ver">감정지침 v3.2 · 스킬판 s7 (2026-12-04) · 감정앱 r21과 같은 지침</p>
-
-      <div class="sk-grid">
-        <article class="sk">
-          <h3>클로드용</h3>
-          <p>설정의 스킬 항목에 압축 파일을 그대로 올립니다. 결과 페이지(HTML)를 만듭니다.</p>
-          <a class="get" href="skills/s7/heritage-screening_v3.2-s7_claude.zip" download aria-label="클로드용 스킬 압축 파일 내려받기, 11.7MB">클로드용 받기 <small>11.7MB</small></a>
-        </article>
-
-        <article class="sk">
-          <h3>제미나이용</h3>
-          <p>웹의 스킬 페이지에 올립니다. 글꼴을 뺀 가벼운 판입니다. 사진 크롭과 결과 페이지는 <b>태스크 창</b>에서만 수행되고, 일반 채팅 창에서는 답만 나옵니다.</p>
-          <a class="get" href="skills/s7/heritage-screening_v3.2-s7_gemini.zip" download aria-label="제미나이용 스킬 압축 파일 내려받기, 68KB">제미나이용 받기 <small>68KB</small></a>
-        </article>
-
-        <article class="sk">
-          <h3>지피티용</h3>
-          <p>스킬 페이지에 올립니다. 결과를 PDF·그림 카드·HTML로 내며, 휴대전화에서는 PDF로 봅니다.</p>
-          <a class="get" href="skills/s7/heritage-screening_v3.2-s7_gpt.zip" download aria-label="지피티용 스킬 압축 파일 내려받기, 19.9MB">지피티용 받기 <small>19.9MB</small></a>
-        </article>
-
-        <article class="sk">
-          <h3>설치·사용 매뉴얼</h3>
-          <p>서비스별 설치 순서, 감정 종류별로 말하는 법, 결과를 보는 법을 적었습니다.</p>
-          <a class="get" href="skill-manual.html" target="_blank" rel="noopener">매뉴얼 보기</a>
-          <a class="get" href="skill-manual_s7.pdf" download aria-label="매뉴얼 PDF 내려받기">PDF로 내려받기</a>
-        </article>
-      </div>
-
-      <p class="sk-warn"><b>감정위원 내부용이며 외부에 배포하지 않습니다.</b> 개인이 만들어 공유하는 참고 도구이며 감정관실의 공식 배포물이 아닙니다. 올린 사진과 증빙은 쓰시는 AI 서비스로 전송되므로, 신청인·소지자의 이름·연락처가 찍힌 증빙은 가리고 올리십시오. 답은 참고용이고 판정은 실물을 본 감정위원이 합니다. 압축 파일은 풀지 않고 그대로 올립니다.</p>
-    </section>
-
     <section class="note">
       <p><b>비문화유산 확인 제도</b>를 중심으로 한 감정 현장의 실무를 하나의 흐름으로 묶었습니다.
       접수된 동산을 <b>판별</b>하고 처리 경로를 정하며(審), 도난 국가유산 목록과 <b>대조</b>하고(査),
@@ -334,7 +276,7 @@ body {
 
   <footer class="foot">
     <span>국가유산청 문화유산감정관실 실무 도구 모음</span>
-    <span>인트로 v4.2 (2026-12-04)</span>
+    <span>인트로 v4.1 (2026-11-26)</span>
   </footer>
 
 </div>

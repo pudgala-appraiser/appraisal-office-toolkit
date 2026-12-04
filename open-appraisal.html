@@ -48,6 +48,18 @@ h1 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 
 .tip + .tip { margin-top: 12px; padding-top: 0; border-top: none; }
 .tip b { font-weight: 500; color: var(--ink); }
 .fine { color: var(--mute); font-size: 12.5px; margin-top: 12px; }
+/* 사진 감정 스킬 — 내려받아 내 계정에 설치하는 것. 위 감정 도구와 굵은 먹 선 하나로 나눈다. 단추는 위와 같은 먹 테두리. */
+.skills { margin-top: 34px; border-top: 2px solid var(--ink); padding-top: 18px; }
+.skills h2 { font-family: var(--serif); font-weight: 500; font-size: 20px; line-height: 1.35; color: var(--ink); }
+.skills p { margin-top: 6px; }
+.skills .ver { margin: 2px 0 14px; }
+.btn small { font-size: 12.5px; font-weight: 400; color: var(--mute); }
+.skills .getnote { color: var(--mute); font-size: 12.5px; line-height: 1.65; margin: -2px 0 14px; }
+.skills .getnote b { font-weight: 500; color: var(--ink); }
+.skills .links { margin-top: 16px; font-size: 14px; }
+.skills .links a { color: var(--ink); font-weight: 500; text-underline-offset: 3px; }
+.skills .warn { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--seam); font-size: 13px; line-height: 1.75; }
+.skills .warn b { font-weight: 500; color: var(--ink); }
 </style>
 </head>
 <body>
@@ -72,6 +84,25 @@ h1 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 
   <p class="tip"><b>사본은 내 아티팩트 목록에 남습니다.</b> 다음부터는 이 화면을 거치지 않고 그 사본을 열면 됩니다. 사본은 원본을 따라 바뀌지 않으므로, 위의 판 표기가 내 사본 맨 아래의 판 표기보다 높아졌으면 다시 복제해 주십시오. 예전 사본은 저절로 없어지지 않으니, 새로 복제한 뒤에는 헷갈리지 않게 지워 주십시오.</p>
   <p class="tip">아이폰·아이패드에서는 클로드 앱의 작은 창으로 열립니다. 넓은 화면으로 쓰시려면 <b>「감정 도구 열기」를 길게 눌러 "새로운 탭에서 열기"</b>를 선택하십시오. 내 사본을 연 뒤 사파리 공유 메뉴에서 <b>「홈 화면에 추가」</b>를 해 두면, 다음부터는 그 아이콘으로 바로 열립니다.</p>
   <p class="fine">사진 등록이 되지 않을 때는 사본 주소를 사파리나 크롬에서 열어 주십시오. 이 도구의 판별은 사진에 근거한 참고용이며, 법적 효력이 있는 확인은 감정위원의 감정으로만 이루어집니다.</p>
+
+  <section class="skills" id="skills" aria-labelledby="sk-h">
+    <h2 id="sk-h">사진 감정 스킬</h2>
+    <p>클로드·제미나이·지피티의 내 계정에 올려 두고 쓰는 스킬입니다. 유물 사진을 올리면 감정 종류에 맞춰 화상 소견을 내고, 명문·인장·굽 같은 부위를 잘라 확대한 근거를 붙입니다. 쓰시는 서비스의 파일 하나만 받아, 압축을 풀지 않고 그대로 올립니다.</p>
+    <p class="ver">감정지침 v3.2 · 스킬판 s7 (2026-12-04) · 감정앱 r21과 같은 지침</p>
+
+    <a class="btn sub" href="skills/s7/heritage-screening_v3.2-s7_claude.zip" download aria-label="클로드용 스킬 압축 파일 내려받기, 11.7MB">클로드용 받기 <small>11.7MB</small></a>
+    <p class="getnote">설정의 스킬 항목에 올립니다. 결과 페이지(HTML)를 만듭니다.</p>
+
+    <a class="btn sub" href="skills/s7/heritage-screening_v3.2-s7_gemini.zip" download aria-label="제미나이용 스킬 압축 파일 내려받기, 68KB">제미나이용 받기 <small>68KB</small></a>
+    <p class="getnote">웹의 스킬 페이지에 올립니다. 사진 크롭과 결과 페이지는 <b>태스크 창</b>에서만 수행되고, 일반 채팅 창에서는 답만 나옵니다.</p>
+
+    <a class="btn sub" href="skills/s7/heritage-screening_v3.2-s7_gpt.zip" download aria-label="지피티용 스킬 압축 파일 내려받기, 19.9MB">지피티용 받기 <small>19.9MB</small></a>
+    <p class="getnote">스킬 페이지에 올립니다. 결과를 PDF·그림 카드·HTML로 내며, 휴대전화에서는 PDF로 봅니다.</p>
+
+    <p class="links"><a href="skill-manual.html">설치·사용 매뉴얼 보기</a><br><a href="skill-manual_s7.pdf" download>매뉴얼 PDF로 내려받기</a></p>
+
+    <p class="warn"><b>감정위원 내부용이며 외부에 배포하지 않습니다.</b> 개인이 만들어 공유하는 참고 도구이며 감정관실의 공식 배포물이 아닙니다. 올린 사진과 증빙은 쓰시는 AI 서비스로 전송되므로, 신청인·소지자의 이름·연락처가 찍힌 증빙은 가리고 올리십시오. 답은 참고용이고 판정은 실물을 본 감정위원이 합니다.</p>
+  </section>
 </div>
 
 <script>
