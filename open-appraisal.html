@@ -54,16 +54,16 @@ h1 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 
 <div class="box">
   <svg class="seal" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" fill="#000000"/><text x="32" y="46">審</text></svg>
   <h1>문화유산 감정</h1>
-  <p id="msg">감정 도구는 각자 사본을 만들어 씁니다.</p>
+  <p id="msg">감정위원용 도구입니다. 각자 사본을 만들어 씁니다.</p>
   <p class="ver" id="ver"></p>
 
   <ol class="steps">
     <li><b>아래 「감정 도구 열기」로 공개 화면을 엽니다.</b>
       <span class="why">Claude에 로그인되어 있어야 합니다.</span></li>
     <li><b>그 화면을 「복제」해 내 사본을 만듭니다.</b>
-      <span class="why">공개 화면에서 바로 「사진 감정 실시」를 누르면 실행되지 않습니다. 감정은 복제한 내 사본에서만 됩니다.</span></li>
-    <li><b>내 사본에서 사진을 등록하고 「사진 감정 실시」를 누릅니다.</b>
-      <span class="why">첫 감정 때 "이 아티팩트는 커넥터를 사용합니다"라는 창이 뜨면 「Claude 사용 허용」을 누릅니다. 감정은 각자의 Claude 사용량에 포함됩니다.</span></li>
+      <span class="why">공개 화면에서 바로 감정 단추를 누르면 실행되지 않습니다. 감정은 복제한 내 사본에서만 됩니다.</span></li>
+    <li><b>내 사본에서 감정 종류를 고르고, 사진을 등록한 뒤 감정 단추를 누릅니다.</b>
+      <span class="why">감정 종류는 검색대·방문·사전예약·반입·일반 다섯이고, 처음에는 방문으로 열립니다. 첫 감정 때 "이 아티팩트는 커넥터를 사용합니다"라는 창이 뜨면 「Claude 사용 허용」을 누릅니다. 감정은 각자의 Claude 사용량에 포함됩니다.</span></li>
   </ol>
 
   <a class="btn" id="open" href="#">감정 도구 열기</a>
@@ -71,7 +71,7 @@ h1 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 
 
   <p class="tip"><b>사본은 내 아티팩트 목록에 남습니다.</b> 다음부터는 이 화면을 거치지 않고 그 사본을 열면 됩니다. 사본은 원본을 따라 바뀌지 않으므로, 위의 판 표기가 내 사본 맨 아래의 판 표기보다 높아졌으면 다시 복제해 주십시오. 예전 사본은 저절로 없어지지 않으니, 새로 복제한 뒤에는 헷갈리지 않게 지워 주십시오.</p>
   <p class="tip">아이폰·아이패드에서는 클로드 앱의 작은 창으로 열립니다. 넓은 화면으로 쓰시려면 <b>「감정 도구 열기」를 길게 눌러 "새로운 탭에서 열기"</b>를 선택하십시오. 내 사본을 연 뒤 사파리 공유 메뉴에서 <b>「홈 화면에 추가」</b>를 해 두면, 다음부터는 그 아이콘으로 바로 열립니다.</p>
-  <p class="fine">사진 등록이 되지 않을 때는 사본 주소를 사파리나 크롬에서 열어 주십시오. 이 도구의 판별은 사진에 근거한 참고용이며, 법적 효력이 있는 확인은 감정위원의 감정으로만 이루어집니다.</p>
+  <p class="fine">사진 등록이 되지 않을 때는 사본 주소를 사파리나 크롬에서 열어 주십시오. 이 도구의 답은 사진에 근거한 AI의 화상 소견으로 참고용이며, 판정은 실물을 본 감정위원이 합니다.</p>
 </div>
 
 <script>
@@ -79,7 +79,7 @@ h1 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 
    APP_URL은 감정앱 원본의 공개 주소다. 이 주소로 연 화면에서는 감정이 실행되지 않고, 복제한 사본에서만 실행된다(2026-11-26 확인).
    그래서 이 화면은 자동으로 넘기지 않는다(v4.0까지는 0.7초 뒤 자동 이동). */
 var APP_URL = "https://claude.ai/artifact/WgXrHwdBUhhE89nRVbg9yX";
-var APP_VERSION_LABEL = "감정지침 v3.2 앱판 r20 (2026-11-26)";
+var APP_VERSION_LABEL = "감정지침 v3.2 앱판 r21 (2026-12-04)";
 
 (function () {
   var link = document.getElementById('open');
